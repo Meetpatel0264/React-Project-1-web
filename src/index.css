@@ -1,0 +1,280 @@
+/* Header  */
+
+.header-bg {
+  background-color: #282f3b;
+}
+
+/* hero section  */
+
+.hero-bg {
+  min-height: 90vh;
+  background: linear-gradient(rgba(20, 30, 48, 0.9), rgba(20, 30, 48, 0.9)),
+    url("./img/hero-bg.jpg") center/cover no-repeat;
+}
+
+.fs-10{
+  font-size: 70px;
+}
+
+.btn-teal {
+  background: #1abc9c;
+  color: #fff;
+  border: none;
+}
+
+.btn-teal:hover {
+  background: #16a085;
+  color: #fff;
+}
+
+.play-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 20px;
+}
+
+.img-border {
+  border-top: 5px solid #1abc9c;
+  border-left: 5px solid #1abc9c;
+
+}
+
+.main-title {
+  color: #078586;
+  font-size: 16px;
+  margin: 0 auto 20px auto;
+  padding: 0 10px 3px 10px;
+  text-decoration: none;
+  text-transform: capitalize;
+  display: block;
+  font-weight: 600;
+  border-left: 1px solid #e4e7ee;
+  border-bottom: 1px solid #e4e7ee;
+  line-height: 26px;
+  width: 20%;
+}
+
+
+/* section 2 */
+
+.managment-section {
+  min-height: 80vh;
+  background: linear-gradient(rgba(20, 30, 48, 0.85), rgba(20, 30, 48, 0.85)),
+    url("./img/cal-action-bg-2.jpg") center/cover no-repeat;
+}
+
+.text-teal {
+  color: #078586;
+}
+
+.play-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.play-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #078586;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-teal {
+  background: #1abc9c;
+  color: #fff;
+  border: none;
+}
+
+.btn-teal:hover {
+  background: #16a085;
+  color: #fff;
+}
+
+.contact-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px dashed rgba(255, 255, 255, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* workflow */
+
+.work-bg{
+  background-color: #f0f3f9;
+}
+
+.dotted-border {
+  border: 2px dotted #000000;
+  border-radius: 8px;
+  padding: 15px;
+}
+
+.dotted-circle {
+  width: 60px;
+  height: 60px;
+  border: 2px dotted #000000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Studies */
+
+.case-img {
+  height: 230px;        
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.case-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;   
+}
+
+/* Insight */
+
+.text-teal {
+  color: #1abc9c;
+}
+
+.bg-in{
+  background-color: #f0f3f9;
+}
+
+.blog-card {
+  position: relative;
+  height: 320px;
+  border-radius: 14px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: flex-end;
+}
+
+.blog-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.blog-overlay {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+  color: #fff;
+}
+
+.blog-cat {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.blog-title {
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.date-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  z-index: 2;
+
+  background: #fff;
+  color: #1abc9c;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+
+/* footer  */
+
+.footer-section {
+  background: #0f1b2d;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #1abc9c;
+}
+
+.footer-post-title {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer-post-title:hover {
+  color: #1abc9c;
+}
+
+.footer-input {
+  background: #1e293b;
+  border: none;
+  color: #fff;
+}
+
+.footer-input::placeholder {
+  color: #94a3b8;
+}
+
+.btn-teal {
+  background: #1abc9c;
+  color: #fff;
+  border: none;
+}
+
+.btn-teal:hover {
+  background: #16a085;
+  color: #fff;
+}
+
+.social-icon {
+  width: 38px;
+  height: 38px;
+  background: #1e293b;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  background: #1abc9c;
+}
